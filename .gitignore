@@ -1,0 +1,9 @@
+testenv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.pytest_cache/
+
+.pynb_checkpoints/
+
+.env
